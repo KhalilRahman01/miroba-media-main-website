@@ -1,14 +1,14 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "miroba-media",
+  "name": "miroba-media-staging",
   "main": "./worker/index.ts",
   "compatibility_date": "2026-05-15",
   "compatibility_flags": ["nodejs_compat"],
   "workers_dev": true,
   "d1_databases": [{
     "binding": "DB",
-    "database_name": "miroba-media-leads",
-    "database_id": "ca913f06-d771-4565-b0a3-59d6656b5b28",
+    "database_name": "miroba-media-staging-leads",
+    "database_id": "1d0d9c6e-0aae-49aa-b326-ec319b494d03",
     "migrations_dir": "drizzle"
   }]
 }
