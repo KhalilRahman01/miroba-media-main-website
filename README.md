@@ -21,5 +21,11 @@ Run `npm ci`, `npm run db:local`, and `npm run dev`. Run `npm run check`, `npm r
 - Email links open the visitor's email app. To enable notifications, configure LEAD_WEBHOOK and LEAD_SECRET as Worker secrets for a trusted HTTPS endpoint that accepts JSON and Bearer authentication. Test delivery separately.
 - Do not commit local databases, .env files, .dev.vars, keys or tokens. Keep collection and retention practices consistent with the privacy page.
 - The design directory contains Blender and Three.js sources. The runtime uses prebuilt files from public and vendor. Retain included third-party licenses.
+## Staging workflow
 
+The staging branch deploys to the separate miroba-media-staging Worker and miroba-media-staging-leads D1 database. Test updates on staging before promoting them to production.
+
+When promoting changes to main, retain the production wrangler.jsonc settings. Do not merge the staging Worker name or D1 configuration into production.
+
+Staging is publicly reachable; use test data only.
 [Workers GitHub integration](https://developers.cloudflare.com/workers/ci-cd/builds/git-integration/github-integration/) · [D1](https://developers.cloudflare.com/d1/) · [Workers limits](https://developers.cloudflare.com/workers/platform/limits/)
