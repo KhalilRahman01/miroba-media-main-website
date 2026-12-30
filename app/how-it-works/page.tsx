@@ -1,0 +1,3 @@
+import Site from '../sections'
+export const metadata={"title": "How It Works | Miroba Media", "description": "Follow a campaign from discovery and ad testing through to customer acquisition.", "alternates": {"canonical": "/how-it-works"}, "openGraph": {"title": "How It Works", "description": "Follow a campaign from discovery and ad testing through to customer acquisition.", "images": ["/original.webp"], "url": "/how-it-works"}}
+export default function Page(){return <Site page="how-it-works"/>}

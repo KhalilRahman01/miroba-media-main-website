@@ -1,0 +1,3 @@
+import Site from '../sections'
+export const metadata={"title": "Free Strategy Call | Miroba Media", "description": "Request a free 30-minute marketing consultation with Miroba Media.", "alternates": {"canonical": "/book-a-call"}, "openGraph": {"title": "Free Strategy Call", "description": "Request a free 30-minute marketing consultation with Miroba Media.", "images": ["/original.webp"], "url": "/book-a-call"}}
+export default function Page(){return <Site page="book-a-call"/>}

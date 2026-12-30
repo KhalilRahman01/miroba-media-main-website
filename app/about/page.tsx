@@ -1,0 +1,3 @@
+import Site from '../sections'
+export const metadata={"title": "About Miroba Media | Miroba Media", "description": "Meet founder Khalilur Rahman and learn about our remote approach to marketing for US businesses.", "alternates": {"canonical": "/about"}, "openGraph": {"title": "About Miroba Media", "description": "Meet founder Khalilur Rahman and learn about our remote approach to marketing for US businesses.", "images": ["/original.webp"], "url": "/about"}}
+export default function Page(){return <Site page="about"/>}

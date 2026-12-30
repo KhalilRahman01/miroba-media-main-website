@@ -1,0 +1,3 @@
+import Site from '../sections'
+export const metadata={"title": "Residential Cleaning Marketing | Miroba Media", "description": "Get qualified inquiries for weekly and biweekly home cleaning with targeted ads.", "alternates": {"canonical": "/cleaning"}, "openGraph": {"title": "Residential Cleaning Marketing", "description": "Get qualified inquiries for weekly and biweekly home cleaning with targeted ads.", "images": ["/original.webp"], "url": "/cleaning"}}
+export default function Page(){return <Site page="cleaning"/>}

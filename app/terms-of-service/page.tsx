@@ -1,0 +1,3 @@
+import Site from '../sections'
+export const metadata={"title": "Terms of Service | Miroba Media", "description": "Website usage and consultation terms.", "alternates": {"canonical": "/terms-of-service"}, "openGraph": {"title": "Terms of Service", "description": "Website usage and consultation terms.", "images": ["/original.webp"], "url": "/terms-of-service"}}
+export default function Page(){return <Site page="terms-of-service"/>}

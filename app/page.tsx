@@ -1,0 +1,3 @@
+import Site from './sections'
+export const metadata={"title": "Miroba Media | Paid Advertising & Lead Generation", "description": "Miroba Media helps businesses attract qualified leads and acquire customers through ads, landing pages, and lead follow-up.", "alternates": {"canonical": "/"}, "openGraph": {"title": "Paid Advertising & Lead Generation", "description": "Miroba Media helps businesses attract qualified leads and acquire customers through ads, landing pages, and lead follow-up.", "images": ["/original.webp"], "url": "/"}}
+export default function Page(){return <Site page=""/>}

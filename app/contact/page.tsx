@@ -1,0 +1,3 @@
+import Site from '../sections'
+export const metadata={"title": "Contact | Miroba Media", "description": "Ask Miroba Media about your business goals and advertising needs.", "alternates": {"canonical": "/contact"}, "openGraph": {"title": "Contact", "description": "Ask Miroba Media about your business goals and advertising needs.", "images": ["/original.webp"], "url": "/contact"}}
+export default function Page(){return <Site page="contact"/>}

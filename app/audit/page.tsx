@@ -1,0 +1,3 @@
+import Site from '../sections'
+export const metadata={"title": "Free Marketing Audit | Miroba Media", "description": "Request a review of your marketing and lead follow-up process.", "alternates": {"canonical": "/audit"}, "openGraph": {"title": "Free Marketing Audit", "description": "Request a review of your marketing and lead follow-up process.", "images": ["/original.webp"], "url": "/audit"}}
+export default function Page(){return <Site page="audit"/>}

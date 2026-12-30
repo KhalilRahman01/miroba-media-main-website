@@ -1,0 +1,3 @@
+import Site from '../sections'
+export const metadata={"title": "Privacy Policy | Miroba Media", "description": "How we handle your inquiries.", "alternates": {"canonical": "/privacy-policy"}, "openGraph": {"title": "Privacy Policy", "description": "How we handle your inquiries.", "images": ["/original.webp"], "url": "/privacy-policy"}}
+export default function Page(){return <Site page="privacy-policy"/>}
