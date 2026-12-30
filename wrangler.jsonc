@@ -8,7 +8,7 @@
   "d1_databases": [{
     "binding": "DB",
     "database_name": "miroba-media-leads",
-    "database_id": "00000000-0000-4000-8000-000000000000",
+    "database_id": "ca913f06-d771-4565-b0a3-59d6656b5b28",
     "migrations_dir": "drizzle"
   }]
 }
